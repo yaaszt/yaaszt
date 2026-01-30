@@ -32,7 +32,7 @@
 
 ###
 
-<p align="left">🎓 Estudante de Análise e Desenvolvimento de Sistemas (3º semestre)  <br>💻 Em formação Full Stack, com foco em desenvolvimento web  <br>🚀 Estudando e praticando para conquistar minha primeira oportunidade em tecnologia</p>
+<p align="left">🎓 ADS | 3º semestre  <br>💻 Full Stack em formação (desenvolvimento web)  <br>🚀 Experiência prática na COP30 | Aprendizado contínuo em tecnologia</p>
 
 
 <h2 align="left">५◦ How to contact me ·˚</h2>
